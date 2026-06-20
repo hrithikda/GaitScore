@@ -1,0 +1,28 @@
+# Xcode / Swift
+## User settings
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+
+## Build artifacts
+build/
+DerivedData/
+.build/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+## Swift Package Manager
+.swiftpm/
+Packages/
+Package.resolved
+
+## CocoaPods / Carthage (if ever added)
+Pods/
+Carthage/Build/
+
+## macOS
+.DS_Store
+*.swp
